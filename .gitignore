@@ -1,0 +1,25 @@
+# Python virtual environments & bytecode
+.venv/
+.build_cache/
+.vbcable_tmp/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+*.spec
+dist/
+build/
+VoxShield.exe
+
+# Local test recordings (never commit personal voice samples!)
+*.wav
+*.flac
+*.mp3
+*.ogg
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voxshield"
+version = "0.1.0"
+description = "Privacy-first, fail-closed real-time DSP voice anonymizer using non-linear McAdams formant warping, decoupled pitch shifting, and zero-glottal synthetic vocoding."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "sounddevice>=0.4.6",
+    "customtkinter>=5.2.0",
+    "edge-tts>=6.1.0",
+    "miniaudio>=1.59",
+    "SpeechRecognition>=3.10.0",
+]
+
+[project.scripts]
+voxshield = "voxshield.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["voxshield*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
