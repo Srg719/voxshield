@@ -56,7 +56,7 @@ flowchart LR
 
 ---
 
-## Benchmarks (Intel Core i5-3470S, 8 GB RAM, CPU-Only)
+## Benchmarks (Intel Core i5-3rd-Gen, 8 GB RAM, CPU-Only)
 
 Measured with `python scripts/benchmark_anonymity.py` on 3.0 s of multi-vowel speech at 24 kHz (`hop = 256`, real-time budget = **10.67 ms/hop**):
 
